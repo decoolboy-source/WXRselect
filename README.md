@@ -11,10 +11,10 @@ thiết bị và xuất phiếu yêu cầu báo giá (CSV / In-PDF / Word).
 
 ## Dữ liệu
 
-`data.js` (hằng `DATABASE.sources`): 4 dòng sản phẩm, 138 model:
+`data.js` (hằng `DATABASE.sources`): 4 dòng sản phẩm, 139 model:
 
-- Dàn ngưng bằng hơi kiểu tấm WXRB — 37 model
-- Dàn ngưng bằng hơi kiểu ống (coil) WXRD — 44 model
+- Dàn ngưng bằng hơi kiểu tấm WXRB — 38 model (WXR Catalogue-202308, Graph 1; đối chiếu từng ô 2026-11-28)
+- Dàn ngưng bằng hơi kiểu ống (coil) WXRD — 44 model (Graph 4)
 - Tháp giải nhiệt khép kín WXC — 42 model
 - Chiller màng rơi WXR-FFDX — 15 model (tra theo công suất lạnh R717 / R134a; trước ở EEselect)
 

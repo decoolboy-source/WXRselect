@@ -1,10 +1,17 @@
 // Cache Storage dùng chung cả origin decoolboy-source.github.io: chỉ xóa cache của chính app này.
 const CACHE_PREFIX = "WXRselect-";
-const CACHE_NAME = CACHE_PREFIX + "v3";
+const CACHE_NAME = CACHE_PREFIX + "v4";
 const CORE_ASSETS = [
   "./",
   "./index.html",
   "./nasa-ui.css",
+  "./nasa-ui.js",
+  "./fonts/bvp-vi-400.woff2",
+  "./fonts/bvp-vi-600.woff2",
+  "./fonts/bvp-vi-700.woff2",
+  "./fonts/bvp-latin-400.woff2",
+  "./fonts/bvp-latin-600.woff2",
+  "./fonts/bvp-latin-700.woff2",
   "./style.css",
   "./app.js",
   "./icons.js",

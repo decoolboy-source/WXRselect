@@ -9,8 +9,9 @@
 <meta name="theme-color" content="#1a1e22" media="(prefers-color-scheme: dark)">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="nasa-ui.css?v=4">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="nasa-ui.css?v=5">
+<link rel="stylesheet" href="style.css?v=12">
+<script src="nasa-ui.js?v=5"></script>
 </head>
 <body>
   <header class="ui-topbar">
@@ -23,9 +24,24 @@
         </span>
       </button>
       <div class="ui-topbar-actions">
-        <button type="button" id="quoteToggle" class="ui-btn ui-btn-sm ui-hide-mobile"><i data-icon="clipboard-list"></i><span id="quoteLabel">Báo cáo</span><span class="ui-count" id="quoteCount">0</span></button>
         <button type="button" id="langToggle" class="ui-btn ui-btn-sm ui-btn-ghost" aria-label="Language"><i data-icon="languages"></i><span id="langLabel" class="ui-mono">EN</span></button>
+        <button id="menuBtn" class="ui-btn ui-btn-sm ui-btn-ghost ui-btn-icon" type="button" popovertarget="uiMenu" aria-label="Menu"><i data-icon="ellipsis-vertical"></i></button>
       </div>
+    </div>
+    <nav class="ui-tabs" aria-label="Tab">
+      <div class="ui-tabs-inner">
+        <button type="button" class="ui-tab" data-ui-mirror="navHome"><i data-icon="search"></i><span data-ui-mirror-label></span></button>
+        <button type="button" id="quoteToggle" class="ui-tab" data-ui-mirror="navQuote"><i data-icon="clipboard-list"></i><span id="quoteLabel">Báo cáo</span><span class="ui-count" id="quoteCount">0</span></button>
+      </div>
+    </nav>
+    <div id="uiMenu" class="ui-menu" popover>
+      <div class="ui-menu-label" data-ui-t="menuTheme">Giao diện</div>
+      <button type="button" class="ui-menu-item" data-theme-set="auto"><i data-icon="monitor"></i><span data-ui-t="themeAuto">Theo máy</span><i data-icon="check" class="ui-menu-check"></i></button>
+      <button type="button" class="ui-menu-item" data-theme-set="light"><i data-icon="sun"></i><span data-ui-t="themeLight">Sáng</span><i data-icon="check" class="ui-menu-check"></i></button>
+      <button type="button" class="ui-menu-item" data-theme-set="dark"><i data-icon="moon"></i><span data-ui-t="themeDark">Tối</span><i data-icon="check" class="ui-menu-check"></i></button>
+      <div class="ui-menu-sep"></div>
+      <button type="button" class="ui-menu-item" data-ui-install hidden><i data-icon="download"></i><span data-ui-t="install">Cài đặt app</span></button>
+      <a class="ui-menu-item" href="/cong-cu/"><i data-icon="external-link"></i><span data-ui-t="menuTools">Các công cụ khác</span></a>
     </div>
   </header>
 
@@ -36,7 +52,7 @@
   </footer>
 
   <nav class="ui-bottombar" aria-label="Menu">
-    <button type="button" class="ui-bottombar-btn" id="navHome"><span class="ui-bottombar-pill"><i data-icon="house"></i></span><span id="navHomeLabel">Trang chủ</span></button>
+    <button type="button" class="ui-bottombar-btn" id="navHome"><span class="ui-bottombar-pill"><i data-icon="search"></i></span><span id="navHomeLabel">Tra cứu</span></button>
     <button type="button" class="ui-bottombar-btn" id="navQuote"><span class="ui-bottombar-pill"><i data-icon="clipboard-list"></i><span class="ui-count" id="quoteCountMobile">0</span></span><span id="navQuoteLabel">Báo cáo</span></button>
   </nav>
 

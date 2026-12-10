@@ -3316,7 +3316,7 @@ const DATABASE = {
     "en": "WXR-FFDX Falling Film Chiller"
    },
    "shortDesc": {
-    "vi": "Chiller màng rơi hệ DX, 50–600 kW, R717 hoặc R134a. Tra theo công suất lạnh.",
+    "vi": "Chiller màng rơi hệ DX, 50–600 kW, R717 hoặc R134a. Tra theo năng suất lạnh.",
     "en": "DX falling film chiller, 50–600 kW, R717 or R134a. Select by cooling capacity."
    },
    "refrigerantOptions": [

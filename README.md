@@ -16,7 +16,7 @@ thiết bị và xuất phiếu yêu cầu báo giá (CSV / In-PDF / Word).
 - Dàn ngưng bằng hơi kiểu tấm WXRB — 38 model (WXR Catalogue-202308, Graph 1; đối chiếu từng ô 2026-11-28)
 - Dàn ngưng bằng hơi kiểu ống (coil) WXRD — 44 model (Graph 4)
 - Tháp giải nhiệt khép kín WXC — 42 model
-- Chiller màng rơi WXR-FFDX — 15 model (tra theo công suất lạnh R717 / R134a; trước ở EEselect)
+- Chiller màng rơi WXR-FFDX — 15 model (tra theo năng suất lạnh R717 / R134a; trước ở EEselect)
 
 Số liệu trích từ catalogue của hãng, chỉ để **tham khảo sơ bộ** — đối chiếu tài liệu gốc
 hoặc nhà cung cấp trước khi chọn thiết bị cho dự án thực tế.
@@ -54,8 +54,8 @@ Repo GitHub `decoolboy-source/WXRselect`, GitHub Pages từ nhánh `main`, thư 
 App chạy tại `/WXRselect/` chung origin với site chính và các app khác, nên:
 
 - Service worker đăng ký tương đối `./sw.js`, scope `./`.
-- Cache tên `WXRselect-v<số>`; khi kích hoạt chỉ xoá cache có tiền tố này.
-- Khoá localStorage có tiền tố `WXRselect:`.
+- Cache tên `WXRselect-v<số>`; khi kích hoạt chỉ xóa cache có tiền tố này.
+- Khóa localStorage có tiền tố `WXRselect:`.
 - File xuất dữ liệu `WXRselect_YYYYMMDD.json` (`app: "WXRselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
@@ -75,5 +75,5 @@ Màu chủ đạo xanh chung cho mọi công cụ (màu nhóm giải nhiệt ch�
 
 ### 2026-11-26.1 — bản đầu `WXRselect-v1`
 
-Tách từ ECselect + EEselect: gộp chiller màng rơi FFDX (loại thiết bị `chiller`, chung giỏ báo giá với dàn ngưng/tháp); chỉ dữ liệu W.X.R® (Wanxiang Refrigeration); khoá lưu trữ, cache,
+Tách từ ECselect + EEselect: gộp chiller màng rơi FFDX (loại thiết bị `chiller`, chung giỏ báo giá với dàn ngưng/tháp); chỉ dữ liệu W.X.R® (Wanxiang Refrigeration); khóa lưu trữ, cache,
 file xuất dữ liệu dùng tiền tố `WXRselect`.

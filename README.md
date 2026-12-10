@@ -59,9 +59,15 @@ App chạy tại `/WXRselect/` chung origin với site chính và các app khác
 - File xuất dữ liệu `WXRselect_YYYYMMDD.json` (`app: "WXRselect"`, `schemaVersion: 1`).
 
 Cập nhật: sửa code/dữ liệu, tăng `CACHE_NAME` trong `sw.js` và `BUILD_VERSION` trong
-`app.js`, push lên `main`. Dòng "build ..." cuối trang cho biết bản đang chạy.
+`app.js`, push lên `main`. Dòng "Ver ..." cuối trang cho biết bản đang chạy.
 
 ## Lịch sử phiên bản
+
+### 1.0.0 — phát hành chính thức lần đầu (10/12/2026)
+
+Đánh số lại phiên bản. Các bản trước ghi theo ngày (`YYYY-MM-DD.n`); từ bản này dùng `1.x.y`:
+sửa lỗi tăng số cuối (1.0.1), thêm tính năng tăng số giữa (1.1.0). Số `CACHE_NAME` trong `sw.js`
+vẫn tăng riêng mỗi lần cập nhật.
 
 ### 2026-12-09.1 — giao diện chung nasa-ui v2
 

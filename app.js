@@ -1,4 +1,4 @@
-const BUILD_VERSION = "2026-12-09.1";
+const BUILD_VERSION = "1.0.0";
 
 const LS_KEYS = { lang: "WXRselect:lang", quoteList: "WXRselect:quoteList", quoteProjectInfo: "WXRselect:quoteProjectInfo" };
 /* [WXRselect] localStorage dùng chung origin với các PWA khác: mọi khóa của app này có tiền tố "WXRselect:". */
@@ -1379,7 +1379,7 @@ refreshLangUI();
 refreshQuoteBadge();
 render({ name: "home" });
 
-document.getElementById("buildVersion").textContent = "build " + BUILD_VERSION;
+document.getElementById("buildVersion").textContent = "Ver " + BUILD_VERSION;
 
 if ("serviceWorker" in navigator) {
   window.addEventListener("load", () => {

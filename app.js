@@ -1237,11 +1237,11 @@ function footerLeftText() {
 
 function exportQuotePrint() {
   const doc = buildReportDocumentHtml();
-  const win = window.open("", "_blank");
-  if (!win) return;
+  // Báo cáo hiện trong lớp phủ ngay trong app (nasa-ui.js), không mở tab mới:
+  // trên trình duyệt điện thoại tab mới không có đường quay lại app.
   const pageWord = LANG === "vi" ? "Trang" : "Page";
   const p = DOC_PAGE;
-  win.document.write(`<!DOCTYPE html>
+  NasaUI.showReport(`<!DOCTYPE html>
     <html lang="${LANG}"><head><meta charset="UTF-8">
     <title>${reportFileName("pdf").replace(/\.pdf$/, "")}</title>
     <style>
@@ -1293,7 +1293,6 @@ function exportQuotePrint() {
     <\/script>
     </body></html>
   `);
-  win.document.close();
 }
 
 function exportQuoteWord() {
